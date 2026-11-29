@@ -1,0 +1,521 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Mohammed Amine Salek, étudiant en BTS SIO SISR, spécialisé en systèmes et réseaux.">
+  <title>Mohammed Amine Salek | Portfolio SISR</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bg: #0b1120;
+      --card: #121d30;
+      --blue: #38bdf8;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 17, 32, 0.95);
+      border-bottom: 1px solid #263449;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: var(--blue);
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--blue);
+    }
+
+    section {
+      padding: 85px 10%;
+      scroll-margin-top: 70px;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .hero small {
+      color: var(--blue);
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 65px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    h1 span, h2 span {
+      color: var(--blue);
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: var(--blue);
+      color: #07111f;
+      border-radius: 7px;
+      font-weight: bold;
+      margin-right: 10px;
+      margin-bottom: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      background: #7dd3fc;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--blue);
+      border: 1px solid var(--blue);
+    }
+
+    h2 {
+      font-size: 34px;
+      margin-bottom: 30px;
+    }
+
+    .description {
+      color: var(--muted);
+      max-width: 800px;
+      margin-bottom: 25px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 25px;
+      border: 1px solid #263449;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--blue);
+    }
+
+    .card h3 {
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card ul {
+      padding-left: 18px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 5px 10px;
+      background: #1e3450;
+      color: #7dd3fc;
+      border-radius: 5px;
+      font-size: 12px;
+      margin: 5px 3px 0 0;
+    }
+
+    .timeline {
+      border-left: 2px solid var(--blue);
+      padding-left: 25px;
+    }
+
+    .timeline-item {
+      margin-bottom: 30px;
+    }
+
+    .timeline-item h3 {
+      color: var(--blue);
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #263449;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media(max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      section {
+        padding: 65px 7%;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AMINE.S</div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ACCUEIL -->
+<section class="hero" id="accueil">
+  <small>BIENVENUE SUR MON PORTFOLIO</small>
+
+  <h1>Mohammed Amine<br><span>Salek</span></h1>
+
+  <p>
+    Étudiant en BTS SIO 2e année, option SISR.
+    Passionné par les systèmes informatiques, les réseaux,
+    la virtualisation et la cybersécurité.
+  </p>
+
+  <div>
+    <a href="#projets" class="btn">Découvrir mes projets</a>
+    <a href="#contact" class="btn btn-outline">Me contacter</a>
+  </div>
+</section>
+
+<!-- A PROPOS -->
+<section id="apropos">
+  <h2>À <span>propos</span> de moi</h2>
+
+  <p class="description">
+    Je suis étudiant en deuxième année de BTS Services Informatiques
+    aux Organisations, option Solutions d'Infrastructure, Systèmes
+    et Réseaux (SISR).
+    <br><br>
+    Je m'intéresse particulièrement à l'administration des systèmes,
+    à la configuration des réseaux, à la virtualisation et à la
+    supervision des infrastructures informatiques.
+    <br><br>
+    Mon objectif est de développer mes compétences techniques et
+    d'évoluer vers un métier d'ingénieur systèmes et réseaux.
+  </p>
+</section>
+
+<!-- COMPETENCES -->
+<section id="competences">
+  <h2>Mes <span>compétences</span></h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Réseaux</h3>
+      <p>
+        Configuration et administration des infrastructures réseau.
+      </p>
+      <span class="tag">TCP/IP</span>
+      <span class="tag">VLAN</span>
+      <span class="tag">DHCP</span>
+      <span class="tag">DNS</span>
+      <span class="tag">Routage</span>
+      <span class="tag">Cisco</span>
+    </div>
+
+    <div class="card">
+      <h3>Systèmes</h3>
+      <p>
+        Installation et administration des systèmes informatiques.
+      </p>
+      <span class="tag">Windows Server</span>
+      <span class="tag">Active Directory</span>
+      <span class="tag">Linux</span>
+      <span class="tag">Debian</span>
+      <span class="tag">SSH</span>
+    </div>
+
+    <div class="card">
+      <h3>Virtualisation</h3>
+      <p>
+        Création et gestion de machines virtuelles.
+      </p>
+      <span class="tag">Proxmox VE</span>
+      <span class="tag">VM</span>
+      <span class="tag">Virtualisation</span>
+    </div>
+
+    <div class="card">
+      <h3>Cybersécurité</h3>
+      <p>
+        Mise en place de règles de sécurité et de filtrage réseau.
+      </p>
+      <span class="tag">pfSense</span>
+      <span class="tag">Firewall</span>
+      <span class="tag">NAT</span>
+      <span class="tag">VPN</span>
+    </div>
+
+    <div class="card">
+      <h3>Conteneurisation</h3>
+      <p>
+        Déploiement et gestion de services informatiques.
+      </p>
+      <span class="tag">Docker</span>
+      <span class="tag">Nginx</span>
+      <span class="tag">Docker Compose</span>
+    </div>
+
+    <div class="card">
+      <h3>Supervision et bases de données</h3>
+      <p>
+        Surveillance des infrastructures et gestion des données.
+      </p>
+      <span class="tag">Grafana</span>
+      <span class="tag">Node-RED</span>
+      <span class="tag">InfluxDB</span>
+      <span class="tag">MySQL</span>
+      <span class="tag">GLPI</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projets">
+  <h2>Mes <span>projets informatiques</span></h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Supervision industrielle</h3>
+      <p>
+        Projet réalisé dans le cadre de mon stage chez MELDOLA
+        Construction : mise en place d'une solution de supervision
+        pour les équipements réseaux industriels.
+      </p>
+      <span class="tag">Grafana</span>
+      <span class="tag">Node-RED</span>
+      <span class="tag">InfluxDB</span>
+      <span class="tag">Docker</span>
+      <span class="tag">SNMP</span>
+    </div>
+
+    <div class="card">
+      <h3>Infrastructure Proxmox</h3>
+      <p>
+        Création d'un environnement de virtualisation avec plusieurs
+        machines virtuelles et organisation des réseaux.
+      </p>
+      <span class="tag">Proxmox</span>
+      <span class="tag">VM</span>
+      <span class="tag">Réseaux</span>
+    </div>
+
+    <div class="card">
+      <h3>Configuration pfSense</h3>
+      <p>
+        Mise en place d'un pare-feu, configuration des interfaces
+        réseau, des VLAN, du NAT et des règles de filtrage.
+      </p>
+      <span class="tag">pfSense</span>
+      <span class="tag">VLAN</span>
+      <span class="tag">NAT</span>
+      <span class="tag">Firewall</span>
+    </div>
+
+    <div class="card">
+      <h3>Déploiement Docker</h3>
+      <p>
+        Installation de Docker sous Debian et déploiement
+        de services web avec des conteneurs.
+      </p>
+      <span class="tag">Debian</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Nginx</span>
+    </div>
+
+    <div class="card">
+      <h3>Gestion de parc informatique</h3>
+      <p>
+        Installation et configuration de GLPI pour la gestion
+        du parc informatique et du support technique.
+      </p>
+      <span class="tag">GLPI</span>
+      <span class="tag">Linux</span>
+      <span class="tag">Apache</span>
+      <span class="tag">MariaDB</span>
+    </div>
+
+    <div class="card">
+      <h3>Administration Windows Server</h3>
+      <p>
+        Mise en pratique de l'administration d'un domaine
+        et de la gestion des utilisateurs avec Active Directory.
+      </p>
+      <span class="tag">Windows Server</span>
+      <span class="tag">AD DS</span>
+      <span class="tag">DNS</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- PARCOURS -->
+<section id="parcours">
+  <h2>Mon <span>parcours</span></h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <h3>BTS SIO – Option SISR</h3>
+      <p>Deuxième année | France</p>
+      <p>
+        Formation en administration des systèmes, réseaux,
+        cybersécurité et gestion des infrastructures informatiques.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Baccalauréat Économie</h3>
+      <p>Lycée Moulay Ismaïl – Meknès, Maroc</p>
+      <p>Formation générale avec spécialisation en économie.</p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Stage – MELDOLA Construction</h3>
+      <p>Meknès, Maroc</p>
+      <p>
+        Participation à un projet de supervision des équipements
+        réseaux industriels.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Me <span>contacter</span></h2>
+
+  <p>
+    Vous souhaitez échanger avec moi à propos d'une opportunité,
+    d'un stage ou d'un projet informatique ?
+  </p>
+
+  <!-- Remplace l'adresse ci-dessous par ton adresse e-mail -->
+  <a href="mailto:tonadresse@email.com" class="btn">
+    Envoyer un e-mail
+  </a>
+
+  <!-- Remplace TON_PSEUDO par ton pseudo GitHub -->
+  <a href="https://github.com/TON_PSEUDO"
+     target="_blank" rel="noopener noreferrer"
+     class="btn btn-outline">
+    Mon GitHub
+  </a>
+
+  <p style="margin-top:25px;">
+    CV : ajoute ton fichier CV.pdf dans ton dépôt GitHub.
+  </p>
+
+  <a href="CV.pdf" class="btn btn-outline" download>
+    Télécharger mon CV
+  </a>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Mohammed Amine Salek – Portfolio BTS SIO SISR</p>
+  <p>Réalisé en HTML, CSS et JavaScript</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
