@@ -1,521 +1,210 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Mohammed Amine Salek, étudiant en BTS SIO SISR, spécialisé en systèmes et réseaux.">
-  <title>Mohammed Amine Salek | Portfolio SISR</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
-    :root {
-      --bg: #0b1120;
-      --card: #121d30;
-      --blue: #38bdf8;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(11, 17, 32, 0.95);
-      border-bottom: 1px solid #263449;
-      padding: 18px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-size: 21px;
-      font-weight: bold;
-      color: var(--blue);
-    }
-
-    nav {
-      display: flex;
-      gap: 22px;
-    }
-
-    nav a {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: var(--blue);
-    }
-
-    section {
-      padding: 85px 10%;
-      scroll-margin-top: 70px;
-    }
-
-    .hero {
-      min-height: 85vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-    }
-
-    .hero small {
-      color: var(--blue);
-      font-size: 16px;
-      margin-bottom: 15px;
-    }
-
-    h1 {
-      font-size: clamp(36px, 6vw, 65px);
-      line-height: 1.2;
-      margin-bottom: 20px;
-    }
-
-    h1 span, h2 span {
-      color: var(--blue);
-    }
-
-    .hero p {
-      max-width: 650px;
-      color: var(--muted);
-      font-size: 18px;
-      margin-bottom: 28px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 12px 24px;
-      background: var(--blue);
-      color: #07111f;
-      border-radius: 7px;
-      font-weight: bold;
-      margin-right: 10px;
-      margin-bottom: 10px;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      transform: translateY(-3px);
-      background: #7dd3fc;
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--blue);
-      border: 1px solid var(--blue);
-    }
-
-    h2 {
-      font-size: 34px;
-      margin-bottom: 30px;
-    }
-
-    .description {
-      color: var(--muted);
-      max-width: 800px;
-      margin-bottom: 25px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--card);
-      padding: 25px;
-      border: 1px solid #263449;
-      border-radius: 12px;
-      transition: 0.3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: var(--blue);
-    }
-
-    .card h3 {
-      color: var(--blue);
-      margin-bottom: 12px;
-    }
-
-    .card p, .card li {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .card ul {
-      padding-left: 18px;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 5px 10px;
-      background: #1e3450;
-      color: #7dd3fc;
-      border-radius: 5px;
-      font-size: 12px;
-      margin: 5px 3px 0 0;
-    }
-
-    .timeline {
-      border-left: 2px solid var(--blue);
-      padding-left: 25px;
-    }
-
-    .timeline-item {
-      margin-bottom: 30px;
-    }
-
-    .timeline-item h3 {
-      color: var(--blue);
-    }
-
-    .timeline-item p {
-      color: var(--muted);
-    }
-
-    .contact {
-      text-align: center;
-    }
-
-    .contact p {
-      color: var(--muted);
-      margin-bottom: 20px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      border-top: 1px solid #263449;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    @media(max-width: 700px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-      }
-
-      nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-      }
-
-      section {
-        padding: 65px 7%;
-      }
-
-      h2 {
-        font-size: 28px;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio de Mohammed Amine Salek, étudiant en BTS SIO option SISR.">
+<title>Mohammed Amine Salek – Portfolio BTS SIO SISR</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--tx:#12202f;--mut:#566779;--ac:#0b62c4;--ac2:#e5effb;--bd:#dbe3ec;--hero:#0c2340;--herotx:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1219;--card:#151e28;--tx:#e8eef5;--mut:#9aabbd;--ac:#5aa9ff;--ac2:#13273b;--bd:#25323f;--hero:#07101a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1219;--card:#151e28;--tx:#e8eef5;--mut:#9aabbd;--ac:#5aa9ff;--ac2:#13273b;--bd:#25323f;--hero:#07101a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:20}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;background:var(--hero);display:flex;align-items:center;gap:4px;padding:10px 20px;overflow-x:auto;white-space:nowrap}
+nav b{color:#fff;margin-right:auto;letter-spacing:.5px;padding-right:16px}
+nav a{color:#b9c8da;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:8px}
+nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.hero{background:var(--hero);color:var(--herotx);padding:72px 20px 80px}
+.wrap{max-width:960px;margin:0 auto}
+.badge{display:inline-block;border:1px solid rgba(255,255,255,.3);padding:4px 14px;border-radius:99px;font-size:13px;color:#b9c8da}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:18px 0 10px}
+.hero p{color:#c6d3e2;font-size:18px;max-width:640px;margin:0 0 28px}
+.btn{display:inline-block;padding:11px 22px;border-radius:10px;text-decoration:none;font-weight:600;margin:0 8px 8px 0;background:#4da3ff;color:#06182c}
+.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.stats div{background:rgba(255,255,255,.08);border-radius:12px;padding:12px 18px;font-size:13px;color:#b9c8da}
+.stats strong{display:block;color:#fff;font-size:20px}
+section{padding:56px 20px}
+section:nth-of-type(even){background:var(--card)}
+h2{font-size:28px;margin:0 0 4px}
+h2::after{content:"";display:block;width:48px;height:4px;background:var(--ac);border-radius:4px;margin-top:8px}
+.sub{color:var(--mut);margin:12px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px}
+section:nth-of-type(even) .card{background:var(--bg)}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.card dl{margin:0 0 12px;font-size:14px}
+.card dt{font-weight:700;color:var(--ac);margin-top:8px}
+.card dd{margin:0;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--ac2);color:var(--ac);font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px}
+.link{display:inline-block;margin-top:12px;color:var(--ac);font-weight:600;font-size:14px;text-decoration:none}
+.link:hover{text-decoration:underline}
+.tl{border-left:3px solid var(--ac);padding-left:20px;margin-left:6px}
+.tl .it{margin-bottom:26px;position:relative}
+.tl .it::before{content:"";position:absolute;left:-28px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--ac)}
+.tl h3{margin:0;font-size:18px}
+.tl small{color:var(--ac);font-weight:600}
+.tl p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border:1px solid var(--bd)}
+th,td{padding:11px 14px;border-bottom:1px solid var(--bd);text-align:left}
+th{background:var(--ac2);color:var(--ac)}
+td.c{text-align:center;color:var(--ac);font-weight:700}
+ul{margin:0;padding-left:20px;color:var(--mut)}
+li{margin-bottom:4px}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+footer{background:var(--hero);color:#9fb2c8;text-align:center;padding:28px 20px;font-size:14px}
+</style>
 </head>
-
 <body>
+<nav>
+<b>AMINE.S</b>
+<a href="#profil">Profil</a><a href="#competences">Compétences</a><a href="#projets">Réalisations</a><a href="#stage">Stage</a><a href="#synthese">Synthèse E5</a><a href="#veille">Veille</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+</nav>
 
-<header>
-  <div class="logo">AMINE.S</div>
-  <nav>
-    <a href="#accueil">Accueil</a>
-    <a href="#apropos">À propos</a>
-    <a href="#competences">Compétences</a>
-    <a href="#projets">Projets</a>
-    <a href="#parcours">Parcours</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+<div class="hero"><div class="wrap">
+<span class="badge">BTS SIO · option SISR · Session 2026</span>
+<h1>Mohammed Amine Salek</h1>
+<p>Étudiant en 2<sup>e</sup> année de BTS Services Informatiques aux Organisations, spécialité Solutions d’Infrastructure, Systèmes et Réseaux. Je conçois, déploie, supervise et sécurise des infrastructures informatiques.</p>
+<a class="btn" href="#projets">Voir mes réalisations</a><a class="btn o" href="#contact">Me contacter</a>
+<div class="stats">
+<div><strong>6</strong>réalisations documentées</div>
+<div><strong>1</strong>stage en entreprise</div>
+<div><strong>3</strong>blocs de compétences</div>
+</div>
+</div></div>
 
-<!-- ACCUEIL -->
-<section class="hero" id="accueil">
-  <small>BIENVENUE SUR MON PORTFOLIO</small>
+<section id="profil"><div class="wrap">
+<h2>Profil</h2>
+<p class="sub">Qui suis-je ?</p>
+<div class="grid">
+<div class="card"><p>Je suis étudiant en deuxième année de BTS SIO option SISR. Je m’intéresse à l’administration des systèmes, à la configuration des réseaux, à la virtualisation, à la supervision et à la cybersécurité.</p><p>Mon objectif est de poursuivre mes études ou d’intégrer un poste d’<strong>administrateur systèmes et réseaux</strong>, avec pour ambition d’évoluer vers un métier d’ingénieur.</p></div>
+<div class="card"><dl>
+<dt>Formation</dt><dd>BTS SIO option SISR (2024 – 2026)</dd>
+<dt>Baccalauréat</dt><dd>Économie, Lycée Moulay Ismaïl, Meknès (Maroc)</dd>
+<dt>Langues</dt><dd>Français, Arabe, [Anglais : niveau]</dd>
+<dt>Centres d’intérêt</dt><dd>Homelab, virtualisation, cybersécurité</dd>
+</dl></div>
+</div>
+</div></section>
 
-  <h1>Mohammed Amine<br><span>Salek</span></h1>
+<section id="competences"><div class="wrap">
+<h2>Compétences</h2>
+<p class="sub">Organisées selon les blocs du référentiel BTS SIO SISR</p>
+<div class="grid">
+<div class="card"><h3>B1 · Support et mise à disposition de services</h3><p>Gestion du parc, du support utilisateurs et des incidents.</p><div class="chips"><span>GLPI</span><span>Ticketing</span><span>Inventaire</span><span>Documentation</span></div></div>
+<div class="card"><h3>B2 · Administration des systèmes et réseaux</h3><p>Installation, administration et supervision des infrastructures.</p><div class="chips"><span>Windows Server</span><span>Active Directory</span><span>Linux Debian</span><span>DNS</span><span>DHCP</span><span>VLAN</span><span>Cisco</span><span>Proxmox VE</span><span>Docker</span><span>Nginx</span><span>Grafana</span><span>Node-RED</span><span>InfluxDB</span><span>MySQL</span></div></div>
+<div class="card"><h3>B3 · Cybersécurité des services informatiques</h3><p>Filtrage, segmentation et accès sécurisés aux services.</p><div class="chips"><span>pfSense</span><span>Pare-feu</span><span>NAT</span><span>VPN</span><span>SSH</span><span>Segmentation VLAN</span></div></div>
+</div>
+</div></section>
 
-  <p>
-    Étudiant en BTS SIO 2e année, option SISR.
-    Passionné par les systèmes informatiques, les réseaux,
-    la virtualisation et la cybersécurité.
-  </p>
+<section id="projets"><div class="wrap">
+<h2>Réalisations</h2>
+<p class="sub">Chaque projet suit la démarche : contexte, objectif, réalisation, résultat</p>
+<div class="grid">
+<div class="card"><h3>Supervision industrielle</h3>
+<dl><dt>Contexte</dt><dd>Stage chez MELDOLA Construction : équipements réseau industriels sans supervision centralisée.</dd>
+<dt>Réalisation</dt><dd>Collecte SNMP, flux Node-RED, stockage InfluxDB et tableaux de bord Grafana, le tout conteneurisé avec Docker.</dd>
+<dt>Résultat</dt><dd>[Visibilité en temps réel sur l’état des équipements, alertes.]</dd></dl>
+<div class="chips"><span>Grafana</span><span>Node-RED</span><span>InfluxDB</span><span>Docker</span><span>SNMP</span></div>
+<a class="link" href="#contact">Documentation : [lien PDF] →</a></div>
 
-  <div>
-    <a href="#projets" class="btn">Découvrir mes projets</a>
-    <a href="#contact" class="btn btn-outline">Me contacter</a>
-  </div>
-</section>
+<div class="card"><h3>Infrastructure Proxmox</h3>
+<dl><dt>Objectif</dt><dd>Disposer d’un environnement de virtualisation pour héberger plusieurs services.</dd>
+<dt>Réalisation</dt><dd>Installation de Proxmox VE, création de VM, organisation des réseaux virtuels.</dd>
+<dt>Résultat</dt><dd>[Plateforme de test fonctionnelle, sauvegardes.]</dd></dl>
+<div class="chips"><span>Proxmox VE</span><span>VM</span><span>Réseaux</span></div>
+<a class="link" href="#contact">Documentation : [lien PDF] →</a></div>
 
-<!-- A PROPOS -->
-<section id="apropos">
-  <h2>À <span>propos</span> de moi</h2>
+<div class="card"><h3>Pare-feu pfSense</h3>
+<dl><dt>Objectif</dt><dd>Sécuriser et segmenter un réseau.</dd>
+<dt>Réalisation</dt><dd>Configuration des interfaces, VLAN, NAT et règles de filtrage.</dd>
+<dt>Résultat</dt><dd>[Réseaux isolés, flux contrôlés.]</dd></dl>
+<div class="chips"><span>pfSense</span><span>VLAN</span><span>NAT</span><span>Firewall</span></div>
+<a class="link" href="#contact">Documentation : [lien PDF] →</a></div>
 
-  <p class="description">
-    Je suis étudiant en deuxième année de BTS Services Informatiques
-    aux Organisations, option Solutions d'Infrastructure, Systèmes
-    et Réseaux (SISR).
-    <br><br>
-    Je m'intéresse particulièrement à l'administration des systèmes,
-    à la configuration des réseaux, à la virtualisation et à la
-    supervision des infrastructures informatiques.
-    <br><br>
-    Mon objectif est de développer mes compétences techniques et
-    d'évoluer vers un métier d'ingénieur systèmes et réseaux.
-  </p>
-</section>
+<div class="card"><h3>Déploiement Docker</h3>
+<dl><dt>Objectif</dt><dd>Déployer des services web de façon reproductible.</dd>
+<dt>Réalisation</dt><dd>Installation de Docker sous Debian, déploiement de Nginx avec Docker Compose.</dd>
+<dt>Résultat</dt><dd>[Services lancés en une commande.]</dd></dl>
+<div class="chips"><span>Debian</span><span>Docker</span><span>Nginx</span></div>
+<a class="link" href="#contact">Documentation : [lien PDF] →</a></div>
 
-<!-- COMPETENCES -->
-<section id="competences">
-  <h2>Mes <span>compétences</span></h2>
+<div class="card"><h3>Gestion de parc avec GLPI</h3>
+<dl><dt>Objectif</dt><dd>Centraliser l’inventaire et le support technique.</dd>
+<dt>Réalisation</dt><dd>Installation de GLPI sur serveur LAMP (Apache, MariaDB), inventaire et gestion des tickets.</dd>
+<dt>Résultat</dt><dd>[Parc recensé, suivi des incidents.]</dd></dl>
+<div class="chips"><span>GLPI</span><span>Linux</span><span>Apache</span><span>MariaDB</span></div>
+<a class="link" href="#contact">Documentation : [lien PDF] →</a></div>
 
-  <div class="grid">
+<div class="card"><h3>Administration Windows Server</h3>
+<dl><dt>Objectif</dt><dd>Gérer centralement utilisateurs et postes d’un domaine.</dd>
+<dt>Réalisation</dt><dd>Installation d’AD DS et DNS, création du domaine, des utilisateurs et des groupes.</dd>
+<dt>Résultat</dt><dd>[Domaine opérationnel, droits maîtrisés.]</dd></dl>
+<div class="chips"><span>Windows Server</span><span>AD DS</span><span>DNS</span></div>
+<a class="link" href="#contact">Documentation : [lien PDF] →</a></div>
+</div>
+</div></section>
 
-    <div class="card">
-      <h3>Réseaux</h3>
-      <p>
-        Configuration et administration des infrastructures réseau.
-      </p>
-      <span class="tag">TCP/IP</span>
-      <span class="tag">VLAN</span>
-      <span class="tag">DHCP</span>
-      <span class="tag">DNS</span>
-      <span class="tag">Routage</span>
-      <span class="tag">Cisco</span>
-    </div>
+<section id="stage"><div class="wrap">
+<h2>Stage en entreprise</h2>
+<p class="sub">MELDOLA Construction · Meknès, Maroc · [dates, durée]</p>
+<div class="grid">
+<div class="card"><h3>Missions</h3><ul><li>Participation à un projet de supervision des équipements réseau industriels</li><li>Déploiement de la chaîne Grafana, Node-RED, InfluxDB sous Docker</li><li>Collecte des données via SNMP</li><li>[Autre mission]</li></ul></div>
+<div class="card"><h3>Ce que j’ai appris</h3><ul><li>Travailler dans un contexte professionnel réel</li><li>Documenter et présenter une solution technique</li><li>[Compétence acquise]</li></ul><a class="link" href="#contact">Rapport de stage : [lien PDF] →</a></div>
+</div>
+</div></section>
 
-    <div class="card">
-      <h3>Systèmes</h3>
-      <p>
-        Installation et administration des systèmes informatiques.
-      </p>
-      <span class="tag">Windows Server</span>
-      <span class="tag">Active Directory</span>
-      <span class="tag">Linux</span>
-      <span class="tag">Debian</span>
-      <span class="tag">SSH</span>
-    </div>
+<section id="synthese"><div class="wrap">
+<h2>Tableau de synthèse E5</h2>
+<p class="sub">Correspondance entre mes réalisations et les blocs de compétences</p>
+<div class="scroll"><table>
+<thead><tr><th>Réalisation</th><th>B1</th><th>B2</th><th>B3</th><th>Contexte</th></tr></thead>
+<tbody>
+<tr><td>Supervision industrielle</td><td class="c">✓</td><td class="c">✓</td><td></td><td>Stage</td></tr>
+<tr><td>Infrastructure Proxmox</td><td></td><td class="c">✓</td><td class="c">✓</td><td>Formation</td></tr>
+<tr><td>Pare-feu pfSense</td><td></td><td class="c">✓</td><td class="c">✓</td><td>Formation</td></tr>
+<tr><td>Déploiement Docker</td><td></td><td class="c">✓</td><td></td><td>Formation</td></tr>
+<tr><td>Gestion de parc GLPI</td><td class="c">✓</td><td class="c">✓</td><td></td><td>Formation</td></tr>
+<tr><td>Windows Server / AD</td><td></td><td class="c">✓</td><td class="c">✓</td><td>Formation</td></tr>
+</tbody></table></div>
+<p class="note">Tableau à ajuster avec les attestations et épreuves déposées sur Cyclades.</p>
+</div></section>
 
-    <div class="card">
-      <h3>Virtualisation</h3>
-      <p>
-        Création et gestion de machines virtuelles.
-      </p>
-      <span class="tag">Proxmox VE</span>
-      <span class="tag">VM</span>
-      <span class="tag">Virtualisation</span>
-    </div>
+<section id="veille"><div class="wrap">
+<h2>Veille technologique</h2>
+<p class="sub">Sujet : [ex. Sécurité des infrastructures virtualisées et conteneurs]</p>
+<div class="grid">
+<div class="card"><h3>Sources</h3><ul><li>ANSSI (cert.ssi.gouv.fr)</li><li>cybermalveillance.gouv.fr</li><li>LeMagIT, Korben, [autres]</li></ul></div>
+<div class="card"><h3>Outils et méthode</h3><ul><li>Agrégateur RSS : [Feedly / Inoreader]</li><li>Alertes : [Google Alerts]</li><li>Fréquence : [hebdomadaire]</li></ul></div>
+<div class="card"><h3>Dernières synthèses</h3><p>[Résumé de 2 à 3 lignes de ce que vous avez appris récemment.]</p><a class="link" href="#contact">Fiche de veille : [lien] →</a></div>
+</div>
+</div></section>
 
-    <div class="card">
-      <h3>Cybersécurité</h3>
-      <p>
-        Mise en place de règles de sécurité et de filtrage réseau.
-      </p>
-      <span class="tag">pfSense</span>
-      <span class="tag">Firewall</span>
-      <span class="tag">NAT</span>
-      <span class="tag">VPN</span>
-    </div>
+<section id="parcours"><div class="wrap">
+<h2>Parcours</h2>
+<p class="sub">Formation et expérience</p>
+<div class="tl">
+<div class="it"><small>2024 – 2026</small><h3>BTS SIO option SISR</h3><p>[Établissement], France. Administration des systèmes, réseaux, cybersécurité, gestion des infrastructures.</p></div>
+<div class="it"><small>[Année]</small><h3>Stage · MELDOLA Construction</h3><p>Meknès, Maroc. Supervision des équipements réseau industriels.</p></div>
+<div class="it"><small>[Année]</small><h3>Baccalauréat Économie</h3><p>Lycée Moulay Ismaïl, Meknès, Maroc.</p></div>
+</div>
+</div></section>
 
-    <div class="card">
-      <h3>Conteneurisation</h3>
-      <p>
-        Déploiement et gestion de services informatiques.
-      </p>
-      <span class="tag">Docker</span>
-      <span class="tag">Nginx</span>
-      <span class="tag">Docker Compose</span>
-    </div>
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p class="sub">Documents à disposition du jury</p>
+<div class="grid">
+<div class="card"><h3>Me joindre</h3><ul><li>E-mail : <a class="link" style="margin:0" href="mailto:prenom.nom@email.com">[ton adresse e-mail]</a></li><li>GitHub : <a class="link" style="margin:0" href="https://github.com/amine4140salek-glitch">github.com/amine4140salek-glitch</a></li><li>LinkedIn : [lien]</li></ul></div>
+<div class="card"><h3>Documents</h3><ul><li><a class="link" style="margin:0" href="https://amine4140salek-glitch.github.io/CV.pdf">Télécharger mon CV</a></li><li>Rapport de stage : [lien]</li><li>Documentations techniques : [lien]</li></ul></div>
+</div>
+</div></section>
 
-    <div class="card">
-      <h3>Supervision et bases de données</h3>
-      <p>
-        Surveillance des infrastructures et gestion des données.
-      </p>
-      <span class="tag">Grafana</span>
-      <span class="tag">Node-RED</span>
-      <span class="tag">InfluxDB</span>
-      <span class="tag">MySQL</span>
-      <span class="tag">GLPI</span>
-    </div>
-
-  </div>
-</section>
-
-<!-- PROJETS -->
-<section id="projets">
-  <h2>Mes <span>projets informatiques</span></h2>
-
-  <div class="grid">
-
-    <div class="card">
-      <h3>Supervision industrielle</h3>
-      <p>
-        Projet réalisé dans le cadre de mon stage chez MELDOLA
-        Construction : mise en place d'une solution de supervision
-        pour les équipements réseaux industriels.
-      </p>
-      <span class="tag">Grafana</span>
-      <span class="tag">Node-RED</span>
-      <span class="tag">InfluxDB</span>
-      <span class="tag">Docker</span>
-      <span class="tag">SNMP</span>
-    </div>
-
-    <div class="card">
-      <h3>Infrastructure Proxmox</h3>
-      <p>
-        Création d'un environnement de virtualisation avec plusieurs
-        machines virtuelles et organisation des réseaux.
-      </p>
-      <span class="tag">Proxmox</span>
-      <span class="tag">VM</span>
-      <span class="tag">Réseaux</span>
-    </div>
-
-    <div class="card">
-      <h3>Configuration pfSense</h3>
-      <p>
-        Mise en place d'un pare-feu, configuration des interfaces
-        réseau, des VLAN, du NAT et des règles de filtrage.
-      </p>
-      <span class="tag">pfSense</span>
-      <span class="tag">VLAN</span>
-      <span class="tag">NAT</span>
-      <span class="tag">Firewall</span>
-    </div>
-
-    <div class="card">
-      <h3>Déploiement Docker</h3>
-      <p>
-        Installation de Docker sous Debian et déploiement
-        de services web avec des conteneurs.
-      </p>
-      <span class="tag">Debian</span>
-      <span class="tag">Docker</span>
-      <span class="tag">Nginx</span>
-    </div>
-
-    <div class="card">
-      <h3>Gestion de parc informatique</h3>
-      <p>
-        Installation et configuration de GLPI pour la gestion
-        du parc informatique et du support technique.
-      </p>
-      <span class="tag">GLPI</span>
-      <span class="tag">Linux</span>
-      <span class="tag">Apache</span>
-      <span class="tag">MariaDB</span>
-    </div>
-
-    <div class="card">
-      <h3>Administration Windows Server</h3>
-      <p>
-        Mise en pratique de l'administration d'un domaine
-        et de la gestion des utilisateurs avec Active Directory.
-      </p>
-      <span class="tag">Windows Server</span>
-      <span class="tag">AD DS</span>
-      <span class="tag">DNS</span>
-    </div>
-
-  </div>
-</section>
-
-<!-- PARCOURS -->
-<section id="parcours">
-  <h2>Mon <span>parcours</span></h2>
-
-  <div class="timeline">
-
-    <div class="timeline-item">
-      <h3>BTS SIO – Option SISR</h3>
-      <p>Deuxième année | France</p>
-      <p>
-        Formation en administration des systèmes, réseaux,
-        cybersécurité et gestion des infrastructures informatiques.
-      </p>
-    </div>
-
-    <div class="timeline-item">
-      <h3>Baccalauréat Économie</h3>
-      <p>Lycée Moulay Ismaïl – Meknès, Maroc</p>
-      <p>Formation générale avec spécialisation en économie.</p>
-    </div>
-
-    <div class="timeline-item">
-      <h3>Stage – MELDOLA Construction</h3>
-      <p>Meknès, Maroc</p>
-      <p>
-        Participation à un projet de supervision des équipements
-        réseaux industriels.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="contact">
-  <h2>Me <span>contacter</span></h2>
-
-  <p>
-    Vous souhaitez échanger avec moi à propos d'une opportunité,
-    d'un stage ou d'un projet informatique ?
-  </p>
-
-  <!-- Remplace l'adresse ci-dessous par ton adresse e-mail -->
-  <a href="mailto:tonadresse@email.com" class="btn">
-    Envoyer un e-mail
-  </a>
-
-  <!-- Remplace TON_PSEUDO par ton pseudo GitHub -->
-  <a href="https://github.com/TON_PSEUDO"
-     target="_blank" rel="noopener noreferrer"
-     class="btn btn-outline">
-    Mon GitHub
-  </a>
-
-  <p style="margin-top:25px;">
-    CV : ajoute ton fichier CV.pdf dans ton dépôt GitHub.
-  </p>
-
-  <a href="CV.pdf" class="btn btn-outline" download>
-    Télécharger mon CV
-  </a>
-</section>
-
-<footer>
-  <p>© <span id="year"></span> Mohammed Amine Salek – Portfolio BTS SIO SISR</p>
-  <p>Réalisé en HTML, CSS et JavaScript</p>
-</footer>
-
-<script>
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
-</script>
-
+<footer>© 2026 Mohammed Amine Salek · Portfolio BTS SIO SISR</footer>
 </body>
 </html>
